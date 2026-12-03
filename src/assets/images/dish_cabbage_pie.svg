@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Пирожок печеный с капустой и яйцом">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3efe6"/>
+      <stop offset="54%" stop-color="#e8e1d1"/>
+      <stop offset="54%" stop-color="#d4b182"/>
+      <stop offset="100%" stop-color="#bb925f"/>
+    </linearGradient>
+    <radialGradient id="plate" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="78%" stop-color="#f5f3ef"/>
+      <stop offset="100%" stop-color="#dcd7ce"/>
+    </radialGradient>
+    <radialGradient id="pie" cx="42%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#f3be68"/>
+      <stop offset="55%" stop-color="#cc7e29"/>
+      <stop offset="100%" stop-color="#8c4c12"/>
+    </radialGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="15" flood-color="#5a3b1b" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <g opacity="0.14" stroke="#7c5228" stroke-width="2">
+    <line x1="0" y1="380" x2="800" y2="380"/>
+    <line x1="0" y1="460" x2="800" y2="460"/>
+    <line x1="0" y1="535" x2="800" y2="535"/>
+  </g>
+  <ellipse cx="400" cy="405" rx="235" ry="98" fill="url(#plate)" filter="url(#shadow)"/>
+  <ellipse cx="400" cy="400" rx="184" ry="70" fill="none" stroke="#e4dfd6" stroke-width="3"/>
+  <!-- Печеный пирожок с румяной корочкой -->
+  <g filter="url(#shadow)" transform="translate(400,368) rotate(-8)">
+    <path d="M-162 12 C-155 -52, -75 -82, 0 -82 C75 -82, 155 -52, 162 12 C152 62, 72 78, 0 78 C-72 78, -152 62, -162 12 Z" fill="url(#pie)"/>
+    <!-- Глянцевый блик от яичной смазки -->
+    <ellipse cx="-24" cy="-34" rx="76" ry="20" fill="#fde3a7" opacity="0.34"/>
+    <!-- Надрезы на корочке -->
+    <g stroke="#924f14" stroke-width="4" stroke-linecap="round" opacity="0.45">
+      <line x1="-68" y1="-22" x2="-42" y2="10"/>
+      <line x1="-10" y1="-28" x2="16" y2="8"/>
+      <line x1="48" y1="-22" x2="72" y2="10"/>
+    </g>
+  </g>
+</svg>

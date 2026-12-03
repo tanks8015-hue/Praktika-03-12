@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Чай черный с лимоном и сахаром">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2efe7"/>
+      <stop offset="56%" stop-color="#e5ded0"/>
+      <stop offset="56%" stop-color="#d2af81"/>
+      <stop offset="100%" stop-color="#b98e5b"/>
+    </linearGradient>
+    <linearGradient id="tea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c46a1a"/>
+      <stop offset="48%" stop-color="#9c3f0c"/>
+      <stop offset="100%" stop-color="#692307"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.45"/>
+      <stop offset="22%" stop-color="#ffffff" stop-opacity="0.1"/>
+      <stop offset="78%" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.38"/>
+    </linearGradient>
+    <radialGradient id="saucer" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="75%" stop-color="#f2efe9"/>
+      <stop offset="100%" stop-color="#d5cfc4"/>
+    </radialGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="15" flood-color="#513417" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <g opacity="0.14" stroke="#7c5228" stroke-width="2">
+    <line x1="0" y1="390" x2="800" y2="390"/>
+    <line x1="0" y1="470" x2="800" y2="470"/>
+    <line x1="0" y1="540" x2="800" y2="540"/>
+  </g>
+  <!-- Пар над горячим чаем -->
+  <g fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.58">
+    <path d="M355 150 C340 120, 372 95, 355 62"/>
+    <path d="M400 138 C386 105, 418 82, 402 48"/>
+    <path d="M445 152 C432 122, 460 98, 445 66"/>
+  </g>
+  <!-- Блюдце -->
+  <ellipse cx="400" cy="455" rx="205" ry="74" fill="url(#saucer)" filter="url(#shadow)"/>
+  <ellipse cx="400" cy="450" rx="145" ry="48" fill="none" stroke="#e2ddd4" stroke-width="3"/>
+  <!-- Ложечка на блюдце -->
+  <g transform="translate(508,452) rotate(-14)">
+    <rect x="-25" y="-5" width="95" height="10" rx="5" fill="#cfd4d6"/>
+    <ellipse cx="76" cy="0" rx="24" ry="13" fill="#dde2e4" stroke="#b9c0c4" stroke-width="2"/>
+  </g>
+  <!-- Ручка стеклянной кружки -->
+  <path d="M498 242 C558 242, 560 368, 488 372" fill="none" stroke="#eae6df" stroke-width="18" stroke-linecap="round"/>
+  <path d="M498 242 C554 242, 556 368, 488 372" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" opacity="0.65"/>
+  <!-- Стакан с чаем -->
+  <g filter="url(#shadow)">
+    <!-- Корпус стакана -->
+    <path d="M298 200 L318 432 C320 450, 480 450, 482 432 L502 200 Z" fill="#f7f4ee" fill-opacity="0.45" stroke="#ffffff" stroke-width="3"/>
+    <!-- Жидкость чая -->
+    <path d="M306 238 L322 424 C324 438, 476 438, 478 424 L494 238 Z" fill="url(#tea)"/>
+    <!-- Поверхность чая -->
+    <ellipse cx="400" cy="238" rx="94" ry="26" fill="#d98126"/>
+    <!-- Долька лимона внутри чая -->
+    <g transform="translate(382,248) rotate(-12)">
+      <ellipse cx="0" cy="0" rx="48" ry="18" fill="#facc15" stroke="#eab308" stroke-width="4"/>
+      <ellipse cx="0" cy="0" rx="40" ry="13" fill="#fef08a"/>
+      <g stroke="#facc15" stroke-width="2">
+        <line x1="-38" y1="0" x2="38" y2="0"/>
+        <line x1="0" y1="-12" x2="0" y2="12"/>
+        <line x1="-26" y1="-9" x2="26" y2="9"/>
+        <line x1="-26" y1="9" x2="26" y2="-9"/>
+      </g>
+    </g>
+    <!-- Стеклянные блики -->
+    <path d="M298 200 L318 432 C320 450, 480 450, 482 432 L502 200 Z" fill="url(#glass)"/>
+    <ellipse cx="400" cy="200" rx="102" ry="28" fill="none" stroke="#ffffff" stroke-width="4" opacity="0.88"/>
+  </g>
+  <!-- Кусочек сахара на блюдце -->
+  <rect x="242" y="424" width="34" height="28" rx="4" fill="#ffffff" stroke="#e5e1d8" stroke-width="2" transform="rotate(-10 259 438)"/>
+</svg>
